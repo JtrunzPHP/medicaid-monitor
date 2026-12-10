@@ -982,7 +982,7 @@
   "https://dhcfp.nv.gov/siteassets/content/resources/rates/Provider_Type_64_FFY_20_Reimbursement_Rates_Compliant.pdf": "89b83c765d2cb9baffc58cf1dc16115754f9e1133261ad5f3de24d563f1aae21",
   "https://medicaid.ms.gov/wp-content/uploads/2026/04/DOM-COMPREHENSIVE-FEE-SCHEDULE-APRIL-2026-FNL.xlsx": "b4325eddb33f95194d37b34497f7baabfcf793cf2dbb1ef9d4bc1fa4358e2b97",
   "https://www.azahcccs.gov/PlansProviders/Downloads/FFSrates/Outpatient/FY26_FS_Outpatient_HospitalFeeSchedule_04012026.xlsx": "80f4b13879f9dd97e8649ec85c3954de9288d64d557c81a2d6cfc003cfa6865c",
-  "https://www.chfs.ky.gov/agencies/dms/DMSFeeRateSchedules/2026MedicaidMSEAfeeSchedule.xlsx": "d0c38ea5a50d6cda1e48afb8a7d56b269ceeb2a4b65bc6556138da66b435d342",
+  "https://www.chfs.ky.gov/agencies/dms/DMSFeeRateSchedules/2026MedicaidMSEAfeeSchedule.xlsx": "4630ff8805cad8c26e40cda91adb0f1ae376b82bb88c429cc44489599935c35d",
   "https://www.hhs.nd.gov/sites/default/files/documents/website-archive/medical-services/rate-2024-1915i-fee-schedule-archive.pdf": "4e1e41918b4bc1160015de80e641660cf4ffc3da5a65f4428c6a6cff81f7e9d0",
   "https://www.hhs.nd.gov/sites/default/files/documents/website-archive/medical-services/rate-2024-ambulance-fee-schedule-archive.pdf": "86f739faa492616a99f5da96acd458c838836d2902fb60d5d540b0760b8285a7",
   "https://www.hhs.nd.gov/sites/default/files/documents/website-archive/medical-services/rate-2024-asc-fee-schedule-archive.pdf": "ca996d21884d9f44edcd1796460a866b6b3c93b276692c58534c2ba3bb23ed9c",
@@ -1387,5 +1387,7 @@
   "https://www.dmas.virginia.gov/media/gdqpidfw/sfy26-home-health-web-v2.pdf": "77e93a7c191a3e8581d70c320eecfd0a050a347916bea6258b76a023e4e01ee4",
   "https://www.hhs.nd.gov/sites/default/files/documents/rate-2026-dec-cah-rates.xlsx": "f25982ecf40793ca4d1ff812db8358becbdce568ebef02d1eb5586ff17cd9622",
   "https://www.hhs.nd.gov/sites/default/files/documents/website-archive/medical-services/rate-2025-dec-cah-rates-archive.pdf": "bef41122486eb6879cf02f5f2be0532bebd55a955c1444bd074e1facc79d1c99",
-  "https://hcpf.colorado.gov/sites/g/files/lrnvjt4251/files/01_CO_Fee%20Schedule_Health%20First%20Colorado_07012026%20v1.7.xlsx": "ca556d2e9c73259787ecf8577a7de33b747990d62f91c4c4e428030d55bc8fd4"
+  "https://hcpf.colorado.gov/sites/g/files/lrnvjt4251/files/01_CO_Fee%20Schedule_Health%20First%20Colorado_07012026%20v1.7.xlsx": "ca556d2e9c73259787ecf8577a7de33b747990d62f91c4c4e428030d55bc8fd4",
+  "https://medicaidprovider.mt.gov/docs/providernotices/2026/Non-EmergencyMedicalTransportationNEMT.pdf": "74af57004c73694537866048c8dbe2956a2ab2458e5a3d94fe08cff7f60ee4dc",
+  "https://medicaidprovider.mt.gov/docs/providernotices/2026/HowProvidersCanSupportMembersWithNon-EmergencyMedicalTransportationNEMTBenefits.pdf": "19e7621a32a28a7bc84c417879b200b25b6ae13e5a1f13b1db437c99c61e1477"
 }
