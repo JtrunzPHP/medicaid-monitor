@@ -1284,9 +1284,9 @@
   "https://www.hca.wa.gov/assets/billers-and-providers/fqhc-rhc-enhancement-rates-20261001.xlsx": "199919540db59f03da25b5fc54e60db741f4fdffbf5dc722a52b5247912c537f",
   "https://www.hca.wa.gov/assets/billers-and-providers/kidneycenters-20261001.xlsx": "cd70121e1b6bd3b7df50f97505d09fc448018544b697af08b6626965b7e742d4",
   "https://www.hca.wa.gov/assets/billers-and-providers/physician-20261001.xlsx": "09873787cff7f7a2b3e85947caab3e8636abb23001a5298d4ccb1a87564aecae",
-  "https://www.azahcccs.gov/PlansProviders/Downloads/FFSrates/Physician/2026/FY27_PhysicianFeeSchedule.xlsx": "7ed334ab5bb010db58051123cf27bbd83271c02bce61d79ff405d2efce0f5886",
+  "https://www.azahcccs.gov/PlansProviders/Downloads/FFSrates/Physician/2026/FY27_PhysicianFeeSchedule.xlsx": "97860c8a2ca0b2a5a1d9c3e78dbe7579a1d28021b4a6fa7a2ddf3fd60e55cb5f",
   "https://www.azahcccs.gov/PlansProviders/Downloads/FFSrates/Physician/2026/FY27_PFS_Surgery-Modifier_AS.xlsx": "0f1b9487ebe2594595541ad0479a0634fa81d20c3fd268a0ebbb68563352c175",
-  "https://www.azahcccs.gov/PlansProviders/Downloads/FFSrates/Physician/2026/FY27_PFS_TechnicalProfessionalComponents.xlsx": "f4ac567e2a26b8f06ce4918e46a3fd5b38e22e78c7b1e94295b4275bc12d516a",
+  "https://www.azahcccs.gov/PlansProviders/Downloads/FFSrates/Physician/2026/FY27_PFS_TechnicalProfessionalComponents.xlsx": "d4951f57e5864da725ae1786588e918ef46632a79364b258ceca862618024380",
   "https://hcpf.colorado.gov/sites/hcpf/files/PAD%20Fee%20Schedule%20-%20CY%202026_Q1_Q2_Q3_Q4%20v1.0.xlsx": "bb13e6d6880cea65c4af8cdc3b7118848fb20241f9e5657165b11b8d9fd34217",
   "https://www.hca.wa.gov/assets/billers-and-providers/family-planning-20261001.xlsx": "2949e60ea71f147bc8078e406f256318eaa5a8071dd9898dad57caa4694a3549",
   "https://www.hca.wa.gov/assets/billers-and-providers/hospice-20261001.xlsx": "348ac61489361538d70f82290fa5f9981e52bd84611241025b125864d6801aa8",
@@ -1381,7 +1381,7 @@
   "https://www.chfs.ky.gov/agencies/dms/DMSFeeRateSchedules/CAHOctober2026.xlsx": "3b74fac1808a64943574bf92636e15f1cb302c783ce5136557bece9065f16598",
   "https://hcpf.colorado.gov/sites/hcpf/files/CHP%2BImmunization_Fee%20Schedule_07.2026_V1.3.xlsx": "188dfaa72720131ce581e041d1aeb6da3388d5a4df0f18e79cd8f76550d67c3a",
   "https://hcpf.colorado.gov/sites/g/files/lrnvjt4251/files/CO_Fee%20Schedule_DME_UPL_07012026%20V1.5.xlsx": "a6793c6bc3b91e28b16464b3d14aa16f40158a3a9559d401fb7409e763910f6e",
-  "https://provider.scdhhs.gov/internet/pdf/manuals/dme/Fee%20Schedule.xlsx": "1231ba5993c39e7e4a3215006341974177bc2f9aa00a02f984aa586e6dc61324",
+  "https://provider.scdhhs.gov/internet/pdf/manuals/dme/Fee%20Schedule.xlsx": "45671d889c27a365b3d70e4dfdcc3f536f6b5df03986dcfa8c285079fbe42f42",
   "http://provider.scdhhs.gov/internet/pdf/manuals/hcbs/Fee%20Schedule.pdf": "966fc603c8ca0ab54b4bafdfa0373c5a4d95dff09c57ff39ab5c05510c104244",
   "https://www.dmas.virginia.gov/media/qgqe0q5q/arts-prtf-rates-web-file-sfy26_20261123.pdf": "410178376a279ea945335e993b7f7b7520e8677afa5b10439c08666c25728960",
   "https://www.dmas.virginia.gov/media/gdqpidfw/sfy26-home-health-web-v2.pdf": "77e93a7c191a3e8581d70c320eecfd0a050a347916bea6258b76a023e4e01ee4",
@@ -1396,5 +1396,7 @@
   "https://www.chfs.ky.gov/agencies/dms/DMSFeeRateSchedules/2027PhysicianFeeSchedule.xlsx": "292cbe0bdbb5a136afcc57d34ad2e3a13491008af8aa576d986d0a2c81423367",
   "https://www.chfs.ky.gov/agencies/dms/DMSFeeRateSchedules/2027TransportationRates.xlsx": "09b663e552208bf4072402434eb314e87f7ca22d16d2c4957e8bccd62e58c074",
   "https://www.chfs.ky.gov/agencies/dms/DMSFeeRateSchedules/CAHNovember2026.xlsx": "5d98194ae33ad7afae423c8d349d1d9899c9ebb900815dbcf7ed5675cdfd9d49",
-  "https://www.hca.wa.gov/assets/billers-and-providers/fqhc-rhc-enhancement-rates-20270101.xlsx": "37ae2754fb3eb85d69ac5718f4bdf8fdc740185e2af8a201daa8b3f54b35fcf9"
+  "https://www.hca.wa.gov/assets/billers-and-providers/fqhc-rhc-enhancement-rates-20270101.xlsx": "37ae2754fb3eb85d69ac5718f4bdf8fdc740185e2af8a201daa8b3f54b35fcf9",
+  "https://www.chfs.ky.gov/agencies/dms/DMSFeeRateSchedules/2027DentalFeeSchedule.xlsx": "e0e9ce001be36691cb96f95906e000036b73c368581789ffd133b8ea698d3f19",
+  "https://medicaidprovider.mt.gov/docs/providernotices/2026/NewOrderingReferringPrescribingProviderWebpageandMonthlyEnrolledProviderListProviderNotice.pdf": "00f661d916951acda6ac63c97bdbecf2a600facc3b50ceff206040d6ff113378"
 }
