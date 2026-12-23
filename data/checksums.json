@@ -1109,13 +1109,13 @@
   "https://www.chfs.ky.gov/agencies/dms/DMSFeeRateSchedules/PsychDPUJuly2026.xlsx": "79fa65c159c6055efec071ed84cb54600d02c148eba25e00f6c3f3d09ed5c90a",
   "https://www.chfs.ky.gov/agencies/dms/DMSFeeRateSchedules/RehabDPUJuly2026.xlsx": "5207310c3e494d8ba37052e426d46b8a562a8bce8d563d862185dd7c468c52b9",
   "https://medicaidprovider.mt.gov/docs/providernotices/2026/SFY27RateAdjustmentImplementationProviderNotice.pdf": "9e922ca5398bb4a5362c67866b5d0346eca5edcb4e7fad8e707fdf19e0578edb",
-  "https://www.oregon.gov/oha/HSD/OHP/Tools/Comparative-Payment-Rate-Analysis-Report-CY25.xlsx": "7f8d3090c251015a69dbf093396d29b2e19deca6608f4a7b65e30d57e46d236d",
+  "https://www.oregon.gov/oha/HSD/OHP/Tools/Comparative-Payment-Rate-Analysis-Report-CY25.xlsx": "f9e272aaaf834664ec295f66e32afcbddbee27b445ae119a781c1401d7a78a8b",
   "https://www.hca.wa.gov/assets/billers-and-providers/fqhc-rhc-enhancement-rates-20260701.xlsx": "bd6237906774ffe404b64b47e59aadba6eb10ec2de350bb770e4263045482370",
   "https://www.azahcccs.gov/PlansProviders/Downloads/FFSrates/CY2025CMSComparativePaymentRateAnalysis.xlsx": "aa78df485cc3320542172f55e508662555e6c365211c5f54ee7f701dcfc0da32",
   "https://www.azahcccs.gov/PlansProviders/Downloads/FFSrates/AZCY2025CMSPaymentRateDisclosure.xlsx": "7c1c4668398be626d84d7e3b7801014edb0a912fd7d8b3b2f634347f2fdfc8c5",
   "https://www.chfs.ky.gov/agencies/dms/DMSFeeRateSchedules/CY25ComparativePaymentRateAnalysis.xlsx": "557296ed23ddbd449eadcc7581eae1fade053d9be4473e3d272e4a7c76b6c572",
   "https://www.chfs.ky.gov/agencies/dms/DMSFeeRateSchedules/CriticalAccessHospitalPerDiemJuly2026.xlsx": "a8b1dad87d915013935c2de39d4a6360eadcc66dcb4d8bbd815332a7fd9d518b",
-  "https://www.oregon.gov/oha/HSD/OHP/Tools/HCBS-Rate-Disclosure.xlsx": "278ed8adbe5317d127a50e77cef0a4864c8be72a5ee5a6f655afff676e676d82",
+  "https://www.oregon.gov/oha/HSD/OHP/Tools/HCBS-Rate-Disclosure.xlsx": "64a08ea993cbfd3ed0fc8ef9c41a7fd999fe123af7ce102da26cc197578c35bf",
   "https://www.hca.wa.gov/assets/billers-and-providers/aba-20260701.xlsx": "f578a6d401ddcac9edb8244099ad13f6878a3f718b85411edb6e4fc8a740cc6f",
   "https://www.hca.wa.gov/assets/billers-and-providers/crt-20260701.xlsx": "b6113f39555fb857b14303747b080e163b04c1498ddd1b0e366fb1ae9e0938cd",
   "https://www.hca.wa.gov/assets/billers-and-providers/enteral-nutrition-20260701.xlsx": "a159e954a3b10ac4c2b220b49b537f7d3e15ef956b802a3c41b193f312a70dc2",
@@ -1398,5 +1398,6 @@
   "https://www.chfs.ky.gov/agencies/dms/DMSFeeRateSchedules/CAHNovember2026.xlsx": "5d98194ae33ad7afae423c8d349d1d9899c9ebb900815dbcf7ed5675cdfd9d49",
   "https://www.hca.wa.gov/assets/billers-and-providers/fqhc-rhc-enhancement-rates-20270101.xlsx": "37ae2754fb3eb85d69ac5718f4bdf8fdc740185e2af8a201daa8b3f54b35fcf9",
   "https://www.chfs.ky.gov/agencies/dms/DMSFeeRateSchedules/2027DentalFeeSchedule.xlsx": "e0e9ce001be36691cb96f95906e000036b73c368581789ffd133b8ea698d3f19",
-  "https://medicaidprovider.mt.gov/docs/providernotices/2026/NewOrderingReferringPrescribingProviderWebpageandMonthlyEnrolledProviderListProviderNotice.pdf": "00f661d916951acda6ac63c97bdbecf2a600facc3b50ceff206040d6ff113378"
+  "https://medicaidprovider.mt.gov/docs/providernotices/2026/NewOrderingReferringPrescribingProviderWebpageandMonthlyEnrolledProviderListProviderNotice.pdf": "00f661d916951acda6ac63c97bdbecf2a600facc3b50ceff206040d6ff113378",
+  "https://www.azahcccs.gov/PlansProviders/Downloads/FFSrates/Physician/2026/FY27_PFS_Maternity_New_Codes_Webfile.xlsx": "6ec3ab649cbe9f01bf44b2cb44308ad396904fa046be006443aa71e38cb89df4"
 }

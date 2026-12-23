@@ -26,10 +26,18 @@ tr:hover td{background:#1a1a2e}
 
     <div class="hdr">
         <h1>🏥 Medicaid Fee Schedule Monitor</h1>
-        <p>4 states updated | 5 files processed | 2482 rate changes | 11 companies impacted</p>
+        <p>2 states updated | 3 files processed | 62 rate changes | 6 companies impacted</p>
     </div>
     
-<div class="card"><h2>Executive Summary</h2><div style="margin-bottom:12px"><div class="kpi" style="border-left-color:#10b981"><div class="kpi-label">Rate Increases</div><div class="kpi-val" style="color:#10b981">0</div></div><div class="kpi" style="border-left-color:#ef4444"><div class="kpi-label">Rate Decreases</div><div class="kpi-val" style="color:#ef4444">0</div></div><div class="kpi" style="border-left-color:#6366f1"><div class="kpi-label">States</div><div class="kpi-val" style="color:#6366f1">4</div></div></div><h3>Most Impacted Companies</h3><table><tr><th>Ticker</th><th>Company</th><th>Segment</th><th>States Hit</th><th>CPT Matches</th><th>Matched Rev</th><th>Flags</th></tr><tr>
+<div class="card"><h2>Executive Summary</h2><div style="margin-bottom:12px"><div class="kpi" style="border-left-color:#10b981"><div class="kpi-label">Rate Increases</div><div class="kpi-val" style="color:#10b981">0</div></div><div class="kpi" style="border-left-color:#ef4444"><div class="kpi-label">Rate Decreases</div><div class="kpi-val" style="color:#ef4444">0</div></div><div class="kpi" style="border-left-color:#6366f1"><div class="kpi-label">States</div><div class="kpi-val" style="color:#6366f1">2</div></div></div><h3>Most Impacted Companies</h3><table><tr><th>Ticker</th><th>Company</th><th>Segment</th><th>States Hit</th><th>CPT Matches</th><th>Matched Rev</th><th>Flags</th></tr><tr>
+                <td><b>ENSG</b></td>
+                <td>Ensign Group</td>
+                <td class="dim"></td>
+                <td>AZ, OR</td>
+                <td>2</td>
+                <td><b>$0.4M</b></td>
+                <td class="warn">0</td>
+            </tr><tr>
                 <td><b>ADUS</b></td>
                 <td>Addus HomeCare</td>
                 <td class="dim"></td>
@@ -38,26 +46,10 @@ tr:hover td{background:#1a1a2e}
                 <td><b>$0.0M</b></td>
                 <td class="warn">0</td>
             </tr><tr>
-                <td><b>ENSG</b></td>
-                <td>Ensign Group</td>
-                <td class="dim"></td>
-                <td>AZ, MT</td>
-                <td>0</td>
-                <td><b>$0.0M</b></td>
-                <td class="warn">0</td>
-            </tr><tr>
                 <td><b>PNTG</b></td>
                 <td>Pennant Group</td>
                 <td class="dim"></td>
-                <td>AZ, MT</td>
-                <td>0</td>
-                <td><b>$0.0M</b></td>
-                <td class="warn">0</td>
-            </tr><tr>
-                <td><b>ACHC</b></td>
-                <td>Acadia Healthcare</td>
-                <td class="dim"></td>
-                <td>KY</td>
+                <td>AZ, OR</td>
                 <td>0</td>
                 <td><b>$0.0M</b></td>
                 <td class="warn">0</td>
@@ -65,1503 +57,478 @@ tr:hover td{background:#1a1a2e}
                 <td><b>THC</b></td>
                 <td>Tenet Healthcare</td>
                 <td class="dim"></td>
-                <td>AZ, SC</td>
+                <td>AZ</td>
+                <td>0</td>
+                <td><b>$0.0M</b></td>
+                <td class="warn">0</td>
+            </tr><tr>
+                <td><b>MODV</b></td>
+                <td>ModivCare</td>
+                <td class="dim"></td>
+                <td>OR</td>
                 <td>0</td>
                 <td><b>$0.0M</b></td>
                 <td class="warn">0</td>
             </tr></table></div>
-<div class="card"><h2>Company Impact — CPT-Level Detail</h2><p class="dim" style="font-size:10px;margin-bottom:10px">Base rate = current Medicaid reimbursement. vs Median = compared to national median across all scraped states. Revenue est = base_rate × state_volume_estimate.</p></div>
-
-
-<div class="card"><h2>Base Rate Report — Current $ by Company × State × CPT</h2><p class="dim" style="font-size:10px;margin-bottom:8px">This is the answer to "what does State X currently pay for Code Y?" for each company's key revenue-driving codes. The base rate is the <b>actual current Medicaid fee schedule amount</b> — not a change, but the underlying reimbursement level that drives revenue.</p><h3 style="color:#f97316">BKD — Brookdale Senior Living</h3><table><tr><th>CPT</th><th>Description</th><th>State</th><th>State Exp%</th><th>Base Rate</th><th>Natl Median</th><th>vs Median</th><th>Rev % of Co</th></tr><tr>
-                <td><b>99308</b></td>
-                <td class="dim">SNF subsequent - low</td>
-                <td><b>CO</b></td>
-                <td>4%</td>
-                <td><b>$60.33</b></td>
-                <td>$60.33</td>
-                <td class="">+0.0%</td>
-                <td>11.0%</td>
-            </tr><tr>
-                <td><b>99307</b></td>
-                <td class="dim">SNF subsequent - straightforward</td>
-                <td><b>CO</b></td>
-                <td>4%</td>
-                <td><b>$35.82</b></td>
-                <td>$35.82</td>
-                <td class="">+0.0%</td>
-                <td>9.0%</td>
-            </tr><tr>
-                <td><b>T1019</b></td>
-                <td class="dim">Personal care services</td>
-                <td><b>CO</b></td>
-                <td>4%</td>
-                <td><b>$6.11</b></td>
-                <td>$6.11</td>
-                <td class="">+0.0%</td>
-                <td>8.0%</td>
-            </tr><tr>
-                <td><b>99309</b></td>
-                <td class="dim">SNF subsequent - moderate</td>
-                <td><b>CO</b></td>
-                <td>4%</td>
-                <td><b>$86.47</b></td>
-                <td>$86.47</td>
-                <td class="">+0.0%</td>
-                <td>6.0%</td>
-            </tr><tr>
-                <td><b>97110</b></td>
-                <td class="dim">Therapeutic exercises</td>
-                <td><b>CO</b></td>
-                <td>4%</td>
-                <td><b>$24.65</b></td>
-                <td>$24.65</td>
-                <td class="">+0.0%</td>
-                <td>5.0%</td>
-            </tr><tr>
-                <td><b>99305</b></td>
-                <td class="dim">SNF initial - moderate</td>
-                <td><b>CO</b></td>
-                <td>4%</td>
-                <td><b>$107.83</b></td>
-                <td>$107.83</td>
-                <td class="">+0.0%</td>
-                <td>4.0%</td>
-            </tr><tr>
-                <td><b>99304</b></td>
-                <td class="dim">SNF initial - low</td>
-                <td><b>CO</b></td>
-                <td>4%</td>
-                <td><b>$135.79</b></td>
-                <td>$135.79</td>
-                <td class="">+0.0%</td>
-                <td>3.0%</td>
-            </tr><tr>
-                <td><b>97140</b></td>
-                <td class="dim">Manual therapy</td>
-                <td><b>CO</b></td>
-                <td>4%</td>
-                <td><b>$23.26</b></td>
-                <td>$23.26</td>
-                <td class="">+0.0%</td>
-                <td>3.0%</td>
-            </tr><tr>
-                <td><b>97530</b></td>
-                <td class="dim">Therapeutic activities</td>
-                <td><b>CO</b></td>
-                <td>4%</td>
-                <td><b>$29.76</b></td>
-                <td>$29.76</td>
-                <td class="">+0.0%</td>
-                <td>2.0%</td>
-            </tr><tr>
-                <td><b>99315</b></td>
-                <td class="dim">SNF discharge 30 min</td>
-                <td><b>CO</b></td>
-                <td>4%</td>
-                <td><b>$66.15</b></td>
-                <td>$66.15</td>
-                <td class="">+0.0%</td>
-                <td>2.0%</td>
-            </tr></table><h3 style="color:#0ea5e9">ENSG — Ensign Group</h3><table><tr><th>CPT</th><th>Description</th><th>State</th><th>State Exp%</th><th>Base Rate</th><th>Natl Median</th><th>vs Median</th><th>Rev % of Co</th></tr><tr>
-                <td><b>99308</b></td>
-                <td class="dim">SNF subsequent - low complexity</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$60.33</b></td>
-                <td>$60.33</td>
-                <td class="">+0.0%</td>
-                <td>12.0%</td>
-            </tr><tr>
-                <td><b>99307</b></td>
-                <td class="dim">SNF subsequent - straightforward</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$35.82</b></td>
-                <td>$35.82</td>
-                <td class="">+0.0%</td>
-                <td>10.0%</td>
-            </tr><tr>
-                <td><b>99309</b></td>
-                <td class="dim">SNF subsequent - moderate</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$86.47</b></td>
-                <td>$86.47</td>
-                <td class="">+0.0%</td>
-                <td>8.0%</td>
-            </tr><tr>
-                <td><b>99305</b></td>
-                <td class="dim">SNF initial visit - moderate</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$107.83</b></td>
-                <td>$107.83</td>
-                <td class="">+0.0%</td>
-                <td>6.0%</td>
-            </tr><tr>
-                <td><b>97110</b></td>
-                <td class="dim">Therapeutic exercises 15 min</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$24.65</b></td>
-                <td>$24.65</td>
-                <td class="">+0.0%</td>
-                <td>6.0%</td>
-            </tr><tr>
-                <td><b>99304</b></td>
-                <td class="dim">SNF initial visit - low</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$135.79</b></td>
-                <td>$135.79</td>
-                <td class="">+0.0%</td>
-                <td>4.0%</td>
-            </tr><tr>
-                <td><b>97140</b></td>
-                <td class="dim">Manual therapy 15 min</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$23.26</b></td>
-                <td>$23.26</td>
-                <td class="">+0.0%</td>
-                <td>4.0%</td>
-            </tr><tr>
-                <td><b>97530</b></td>
-                <td class="dim">Therapeutic activities 15 min</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$29.76</b></td>
-                <td>$29.76</td>
-                <td class="">+0.0%</td>
-                <td>4.0%</td>
-            </tr><tr>
-                <td><b>99306</b></td>
-                <td class="dim">SNF initial visit - high</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$147.31</b></td>
-                <td>$147.31</td>
-                <td class="">+0.0%</td>
-                <td>3.0%</td>
-            </tr><tr>
-                <td><b>99310</b></td>
-                <td class="dim">SNF subsequent - high complexity</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$124.18</b></td>
-                <td>$124.18</td>
-                <td class="">+0.0%</td>
-                <td>3.0%</td>
-            </tr><tr>
-                <td><b>97116</b></td>
-                <td class="dim">Gait training 15 min</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$24.65</b></td>
-                <td>$24.65</td>
-                <td class="">+0.0%</td>
-                <td>3.0%</td>
-            </tr><tr>
-                <td><b>99315</b></td>
-                <td class="dim">SNF discharge day mgmt 30 min</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$66.15</b></td>
-                <td>$66.15</td>
-                <td class="">+0.0%</td>
-                <td>2.0%</td>
-            </tr><tr>
-                <td><b>97535</b></td>
-                <td class="dim">Self-care management training</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$27.48</b></td>
-                <td>$27.48</td>
-                <td class="">+0.0%</td>
-                <td>2.0%</td>
-            </tr><tr>
-                <td><b>97161</b></td>
-                <td class="dim">PT evaluation low complexity</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$83.86</b></td>
-                <td>$83.86</td>
-                <td class="">+0.0%</td>
-                <td>2.0%</td>
-            </tr><tr>
-                <td><b>97162</b></td>
-                <td class="dim">PT evaluation moderate</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$83.86</b></td>
-                <td>$83.86</td>
-                <td class="">+0.0%</td>
-                <td>2.0%</td>
-            </tr><tr>
+<div class="card"><h2>Company Impact — CPT-Level Detail</h2><p class="dim" style="font-size:10px;margin-bottom:10px">Base rate = current Medicaid reimbursement. vs Median = compared to national median across all scraped states. Revenue est = base_rate × state_volume_estimate.</p><h3 style="color:#0ea5e9">ENSG — Ensign Group ()</h3><p class="dim" style="font-size:10px">Medicaid rev: $2125M | Medicaid mix: 42% | Matched: $0.4M across 2 codes</p><table><tr><th>State</th><th>CPT</th><th>Description</th><th>Base Rate</th><th>Natl Median</th><th>vs Median</th><th>Est Volume</th><th>Est Revenue</th></tr><tr>
+                <td><b>OR</b></td>
                 <td><b>99213</b></td>
                 <td class="dim">Office visit - low complexity</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$73.99</b></td>
-                <td>$73.99</td>
+                <td><b>$76.51</b></td>
+                <td>$76.51</td>
                 <td class="">+0.0%</td>
-                <td>2.0%</td>
+                <td>3,000</td>
+                <td>$229,530</td>
             </tr><tr>
-                <td><b>97112</b></td>
-                <td class="dim">Neuromuscular reeducation</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$27.42</b></td>
-                <td>$27.42</td>
-                <td class="">+0.0%</td>
-                <td>2.0%</td>
-            </tr><tr>
-                <td><b>99316</b></td>
-                <td class="dim">SNF discharge day mgmt 60+ min</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$106.11</b></td>
-                <td>$106.11</td>
-                <td class="">+0.0%</td>
-                <td>1.0%</td>
-            </tr><tr>
-                <td><b>97163</b></td>
-                <td class="dim">PT evaluation high complexity</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$83.86</b></td>
-                <td>$83.86</td>
-                <td class="">+0.0%</td>
-                <td>1.0%</td>
-            </tr><tr>
+                <td><b>OR</b></td>
                 <td><b>99214</b></td>
                 <td class="dim">Office visit - moderate</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$104.54</b></td>
-                <td>$104.54</td>
+                <td><b>$107.54</b></td>
+                <td>$107.54</td>
                 <td class="">+0.0%</td>
-                <td>1.0%</td>
-            </tr></table><h3 style="color:#ec4899">LFST — LifeStance Health</h3><table><tr><th>CPT</th><th>Description</th><th>State</th><th>State Exp%</th><th>Base Rate</th><th>Natl Median</th><th>vs Median</th><th>Rev % of Co</th></tr><tr>
-                <td><b>90837</b></td>
-                <td class="dim">Psychotherapy 60 min</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$135.35</b></td>
-                <td>$135.35</td>
-                <td class="">+0.0%</td>
-                <td>28.0%</td>
-            </tr><tr>
-                <td><b>90834</b></td>
-                <td class="dim">Psychotherapy 45 min</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$92.98</b></td>
-                <td>$92.98</td>
-                <td class="">+0.0%</td>
-                <td>22.0%</td>
-            </tr><tr>
-                <td><b>90791</b></td>
-                <td class="dim">Psychiatric diagnostic eval</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$146.04</b></td>
-                <td>$146.04</td>
-                <td class="">+0.0%</td>
-                <td>8.0%</td>
-            </tr><tr>
-                <td><b>90832</b></td>
-                <td class="dim">Psychotherapy 30 min</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$71.30</b></td>
-                <td>$71.30</td>
-                <td class="">+0.0%</td>
-                <td>7.0%</td>
-            </tr><tr>
-                <td><b>99213</b></td>
-                <td class="dim">Office visit - low complexity</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$73.99</b></td>
-                <td>$73.99</td>
-                <td class="">+0.0%</td>
-                <td>5.0%</td>
-            </tr><tr>
-                <td><b>99214</b></td>
-                <td class="dim">Office visit - moderate</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$104.54</b></td>
-                <td>$104.54</td>
-                <td class="">+0.0%</td>
-                <td>4.0%</td>
-            </tr><tr>
-                <td><b>90847</b></td>
-                <td class="dim">Family psychotherapy w/ patient</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$91.43</b></td>
-                <td>$91.43</td>
-                <td class="">+0.0%</td>
-                <td>3.0%</td>
-            </tr><tr>
-                <td><b>90833</b></td>
-                <td class="dim">Psychotherapy 30 min add-on to E/M</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$66.39</b></td>
-                <td>$66.39</td>
-                <td class="">+0.0%</td>
-                <td>2.0%</td>
-            </tr><tr>
-                <td><b>90836</b></td>
-                <td class="dim">Psychotherapy 45 min add-on to E/M</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$82.94</b></td>
-                <td>$82.94</td>
-                <td class="">+0.0%</td>
-                <td>2.0%</td>
-            </tr><tr>
-                <td><b>96127</b></td>
-                <td class="dim">BH screening (PHQ-9 etc)</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$18.02</b></td>
-                <td>$18.02</td>
-                <td class="">+0.0%</td>
-                <td>1.0%</td>
-            </tr></table><h3 style="color:#a855f7">MD — Pediatrix Medical Group</h3><table><tr><th>CPT</th><th>Description</th><th>State</th><th>State Exp%</th><th>Base Rate</th><th>Natl Median</th><th>vs Median</th><th>Rev % of Co</th></tr><tr>
-                <td><b>99469</b></td>
-                <td class="dim">Neonatal critical care subsequent</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$397.68</b></td>
-                <td>$397.68</td>
-                <td class="">+0.0%</td>
-                <td>18.0%</td>
-            </tr><tr>
-                <td><b>99468</b></td>
-                <td class="dim">Neonatal critical care initial</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$947.71</b></td>
-                <td>$947.71</td>
-                <td class="">+0.0%</td>
-                <td>12.0%</td>
-            </tr><tr>
-                <td><b>99472</b></td>
-                <td class="dim">Pediatric critical care subsequent</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$408.43</b></td>
-                <td>$408.43</td>
-                <td class="">+0.0%</td>
-                <td>8.0%</td>
-            </tr><tr>
-                <td><b>99471</b></td>
-                <td class="dim">Pediatric critical care initial</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$621.67</b></td>
-                <td>$621.67</td>
-                <td class="">+0.0%</td>
-                <td>6.0%</td>
-            </tr><tr>
-                <td><b>99478</b></td>
-                <td class="dim">Low birthweight intensive subsequen</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$139.86</b></td>
-                <td>$139.86</td>
-                <td class="">+0.0%</td>
-                <td>6.0%</td>
-            </tr><tr>
-                <td><b>99477</b></td>
-                <td class="dim">Newborn intensive care initial</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$352.63</b></td>
-                <td>$352.63</td>
-                <td class="">+0.0%</td>
-                <td>5.0%</td>
-            </tr><tr>
-                <td><b>99460</b></td>
-                <td class="dim">Newborn initial hospital care</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$74.62</b></td>
-                <td>$74.62</td>
-                <td class="">+0.0%</td>
-                <td>5.0%</td>
-            </tr><tr>
-                <td><b>99479</b></td>
-                <td class="dim">Low birthweight 1500-2500g subseque</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$126.83</b></td>
-                <td>$126.83</td>
-                <td class="">+0.0%</td>
-                <td>4.0%</td>
-            </tr><tr>
-                <td><b>99462</b></td>
-                <td class="dim">Newborn subsequent care</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$32.44</b></td>
-                <td>$32.44</td>
-                <td class="">+0.0%</td>
-                <td>4.0%</td>
-            </tr><tr>
-                <td><b>99291</b></td>
-                <td class="dim">Critical care first 30-74 min</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$224.80</b></td>
-                <td>$224.80</td>
-                <td class="">+0.0%</td>
-                <td>4.0%</td>
-            </tr><tr>
-                <td><b>99465</b></td>
-                <td class="dim">Newborn resuscitation</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$149.99</b></td>
-                <td>$149.99</td>
-                <td class="">+0.0%</td>
-                <td>3.0%</td>
-            </tr><tr>
-                <td><b>99292</b></td>
-                <td class="dim">Critical care add'l 30 min</td>
-                <td><b>CO</b></td>
-                <td>6%</td>
-                <td><b>$97.28</b></td>
-                <td>$97.28</td>
-                <td class="">+0.0%</td>
-                <td>2.0%</td>
-            </tr></table><h3 style="color:#06b6d4">MODV — ModivCare</h3><table><tr><th>CPT</th><th>Description</th><th>State</th><th>State Exp%</th><th>Base Rate</th><th>Natl Median</th><th>vs Median</th><th>Rev % of Co</th></tr><tr>
-                <td><b>T2003</b></td>
-                <td class="dim">NEMT encounter/trip</td>
-                <td><b>CO</b></td>
-                <td>7%</td>
-                <td><b>$2.06</b></td>
-                <td>$2.06</td>
-                <td class="">+0.0%</td>
-                <td>10.0%</td>
-            </tr><tr>
-                <td><b>T1019</b></td>
-                <td class="dim">Personal care services 15 min</td>
-                <td><b>CO</b></td>
-                <td>7%</td>
-                <td><b>$6.11</b></td>
-                <td>$6.11</td>
-                <td class="">+0.0%</td>
-                <td>10.0%</td>
-            </tr><tr>
-                <td><b>A0120</b></td>
-                <td class="dim">NEMT mini-bus</td>
-                <td><b>CO</b></td>
-                <td>7%</td>
-                <td><b>$7.00</b></td>
-                <td>$7.00</td>
-                <td class="">+0.0%</td>
-                <td>2.0%</td>
-            </tr></table><h3 style="color:#10b981">PNTG — Pennant Group</h3><table><tr><th>CPT</th><th>Description</th><th>State</th><th>State Exp%</th><th>Base Rate</th><th>Natl Median</th><th>vs Median</th><th>Rev % of Co</th></tr><tr>
-                <td><b>99342</b></td>
-                <td class="dim">Home visit - moderate</td>
-                <td><b>CO</b></td>
-                <td>10%</td>
-                <td><b>$73.38</b></td>
-                <td>$73.38</td>
-                <td class="">+0.0%</td>
-                <td>8.0%</td>
-            </tr><tr>
-                <td><b>99347</b></td>
-                <td class="dim">Home visit follow-up - straightforw</td>
-                <td><b>CO</b></td>
-                <td>10%</td>
-                <td><b>$48.13</b></td>
-                <td>$48.13</td>
-                <td class="">+0.0%</td>
-                <td>7.0%</td>
-            </tr><tr>
-                <td><b>99341</b></td>
-                <td class="dim">Home visit - low complexity</td>
-                <td><b>CO</b></td>
-                <td>10%</td>
-                <td><b>$53.16</b></td>
-                <td>$53.16</td>
-                <td class="">+0.0%</td>
-                <td>6.0%</td>
-            </tr><tr>
-                <td><b>99308</b></td>
-                <td class="dim">SNF subsequent - low</td>
-                <td><b>CO</b></td>
-                <td>10%</td>
-                <td><b>$60.33</b></td>
-                <td>$60.33</td>
-                <td class="">+0.0%</td>
-                <td>6.0%</td>
-            </tr><tr>
-                <td><b>99348</b></td>
-                <td class="dim">Home visit follow-up - low</td>
-                <td><b>CO</b></td>
-                <td>10%</td>
-                <td><b>$72.36</b></td>
-                <td>$72.36</td>
-                <td class="">+0.0%</td>
-                <td>5.0%</td>
-            </tr><tr>
-                <td><b>99307</b></td>
-                <td class="dim">SNF subsequent - straightforward</td>
-                <td><b>CO</b></td>
-                <td>10%</td>
-                <td><b>$35.82</b></td>
-                <td>$35.82</td>
-                <td class="">+0.0%</td>
-                <td>5.0%</td>
-            </tr><tr>
-                <td><b>97110</b></td>
-                <td class="dim">Therapeutic exercises</td>
-                <td><b>CO</b></td>
-                <td>10%</td>
-                <td><b>$24.65</b></td>
-                <td>$24.65</td>
-                <td class="">+0.0%</td>
-                <td>4.0%</td>
-            </tr><tr>
-                <td><b>97140</b></td>
-                <td class="dim">Manual therapy</td>
-                <td><b>CO</b></td>
-                <td>10%</td>
-                <td><b>$23.26</b></td>
-                <td>$23.26</td>
-                <td class="">+0.0%</td>
-                <td>2.0%</td>
-            </tr></table><h3 style="color:#f59e0b">SGRY — Surgery Partners</h3><table><tr><th>CPT</th><th>Description</th><th>State</th><th>State Exp%</th><th>Base Rate</th><th>Natl Median</th><th>vs Median</th><th>Rev % of Co</th></tr><tr>
-                <td><b>66984</b></td>
-                <td class="dim">Cataract surgery</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$541.97</b></td>
-                <td>$541.97</td>
-                <td class="">+0.0%</td>
-                <td>10.0%</td>
-            </tr><tr>
-                <td><b>27447</b></td>
-                <td class="dim">Total knee replacement</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$1,019.96</b></td>
-                <td>$1,019.96</td>
-                <td class="">+0.0%</td>
-                <td>8.0%</td>
-            </tr><tr>
-                <td><b>29881</b></td>
-                <td class="dim">Knee arthroscopy/meniscectomy</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$438.00</b></td>
-                <td>$438.00</td>
-                <td class="">+0.0%</td>
-                <td>7.0%</td>
-            </tr><tr>
-                <td><b>45380</b></td>
-                <td class="dim">Colonoscopy w/ biopsy</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$254.41</b></td>
-                <td>$254.41</td>
-                <td class="">+0.0%</td>
-                <td>6.0%</td>
-            </tr><tr>
-                <td><b>27130</b></td>
-                <td class="dim">Total hip replacement</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$1,021.01</b></td>
-                <td>$1,021.01</td>
-                <td class="">+0.0%</td>
-                <td>5.0%</td>
-            </tr><tr>
-                <td><b>43239</b></td>
-                <td class="dim">Upper GI endoscopy w/ biopsy</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$112.75</b></td>
-                <td>$112.75</td>
-                <td class="">+0.0%</td>
-                <td>5.0%</td>
-            </tr><tr>
-                <td><b>62323</b></td>
-                <td class="dim">Lumbar epidural injection</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$108.66</b></td>
-                <td>$108.66</td>
-                <td class="">+0.0%</td>
-                <td>4.0%</td>
-            </tr><tr>
-                <td><b>63030</b></td>
-                <td class="dim">Lumbar laminotomy</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$758.15</b></td>
-                <td>$758.15</td>
-                <td class="">+0.0%</td>
-                <td>3.0%</td>
-            </tr><tr>
-                <td><b>23472</b></td>
-                <td class="dim">Shoulder arthroplasty</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$1,149.60</b></td>
-                <td>$1,149.60</td>
-                <td class="">+0.0%</td>
-                <td>3.0%</td>
-            </tr><tr>
-                <td><b>66821</b></td>
-                <td class="dim">YAG laser capsulotomy</td>
-                <td><b>CO</b></td>
-                <td>5%</td>
-                <td><b>$257.79</b></td>
-                <td>$257.79</td>
-                <td class="">+0.0%</td>
-                <td>2.0%</td>
+                <td>1,800</td>
+                <td>$193,572</td>
             </tr></table></div>
-<div class="card"><h2>All Rate Changes — Code-Level Detail</h2><h3>AZ — 998 changes (↑0 ↓0)</h3><table><tr><th>Code</th><th>Description</th><th>Old Rate</th><th>New Rate</th><th>Change</th><th>%</th><th>Direction</th></tr><tr>
-                <td><b>0506T</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>0507T</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>0683T</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>0684T</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>0685T</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>0689T</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>0690T</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>0691T</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>0694T</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>0697T</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>0698T</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>0700T</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>0701T</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>51725</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>51726</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>51727</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>51728</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>51729</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>51736</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>51741</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>51784</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>51785</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>51792</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>51797</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>54240</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
+
+<div class="card"><h2>Cross-State Rate Comparison — Key CPT Codes</h2><p class="dim" style="font-size:10px;margin-bottom:8px">Current base Medicaid reimbursement by state for high-volume procedure codes. Highest rate in green, lowest in red. Use this to identify states paying above/below peers.</p><table><tr><th>Code</th><th>Description</th><th>OR</th><th>Min</th><th>Max</th><th>Spread</th></tr><tr><td><b>99213</b></td><td class="dim">Office Visit - Low</td><td style="">$76.51</td><td class="pos">$76.51</td><td class="neg">$76.51</td><td class="">0%</td></tr><tr><td><b>99214</b></td><td class="dim">Office Visit - Moderate</td><td style="">$107.54</td><td class="pos">$107.54</td><td class="neg">$107.54</td><td class="">0%</td></tr><tr><td><b>99215</b></td><td class="dim">Office Visit - High</td><td style="">$150.85</td><td class="pos">$150.85</td><td class="neg">$150.85</td><td class="">0%</td></tr></table></div>
+<div class="card"><h2>Base Rate Report — Current $ by Company × State × CPT</h2><p class="dim" style="font-size:10px;margin-bottom:8px">This is the answer to "what does State X currently pay for Code Y?" for each company's key revenue-driving codes. The base rate is the <b>actual current Medicaid fee schedule amount</b> — not a change, but the underlying reimbursement level that drives revenue.</p><h3 style="color:#0ea5e9">ENSG — Ensign Group</h3><table><tr><th>CPT</th><th>Description</th><th>State</th><th>State Exp%</th><th>Base Rate</th><th>Natl Median</th><th>vs Median</th><th>Rev % of Co</th></tr><tr>
+                <td><b>99213</b></td>
+                <td class="dim">Office visit - low complexity</td>
+                <td><b>OR</b></td>
+                <td>3%</td>
+                <td><b>$76.51</b></td>
+                <td>$76.51</td>
+                <td class="">+0.0%</td>
+                <td>2.0%</td>
             </tr><tr>
-                <td><b>54250</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>59020</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>59025</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>61715</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>62252</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70015</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70030</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70100</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70110</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70120</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70130</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70134</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70140</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70150</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70160</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70170</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70190</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70200</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70210</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70220</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70240</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70250</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70260</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70300</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr>
-                <td><b>70310</b></td>
-                <td class="dim"></td>
-                <td>—</td>
-                <td><b>$0.00</b></td>
-                <td class="neg">—</td>
-                <td>—</td>
-                <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr><td colspan="7" class="dim">... and 948 more</td></tr></table><h3>SC — 1484 changes (↑0 ↓0)</h3><table><tr><th>Code</th><th>Description</th><th>Old Rate</th><th>New Rate</th><th>Change</th><th>%</th><th>Direction</th></tr><tr>
-                <td><b>A4206</b></td>
+                <td><b>99214</b></td>
+                <td class="dim">Office visit - moderate</td>
+                <td><b>OR</b></td>
+                <td>3%</td>
+                <td><b>$107.54</b></td>
+                <td>$107.54</td>
+                <td class="">+0.0%</td>
+                <td>1.0%</td>
+            </tr></table></div>
+<div class="card"><h2>All Rate Changes — Code-Level Detail</h2><h3>OR — 62 changes (↑0 ↓0)</h3><table><tr><th>Code</th><th>Description</th><th>Old Rate</th><th>New Rate</th><th>Change</th><th>%</th><th>Direction</th></tr><tr>
+                <td><b>99202</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$0.20</b></td>
+                <td><b>$60.22</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4207</b></td>
+                <td><b>99203</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$0.28</b></td>
+                <td><b>$93.39</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4208</b></td>
+                <td><b>99204</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$0.29</b></td>
+                <td><b>$139.85</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4209</b></td>
+                <td><b>99205</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$1.03</b></td>
+                <td><b>$184.46</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4213</b></td>
+                <td><b>99211</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$0.71</b></td>
+                <td><b>$19.69</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4215</b></td>
+                <td><b>99212</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$0.26</b></td>
+                <td><b>$47.46</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4216</b></td>
+                <td><b>99213</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$0.51</b></td>
+                <td><b>$76.51</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4217</b></td>
+                <td><b>99214</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$3.07</b></td>
+                <td><b>$107.54</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4218</b></td>
+                <td><b>99215</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$0.45</b></td>
+                <td><b>$150.85</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4221</b></td>
+                <td><b>99381</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$20.27</b></td>
+                <td><b>$91.67</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4222</b></td>
+                <td><b>99382</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$38.45</b></td>
+                <td><b>$95.97</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4224</b></td>
+                <td><b>99383</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$20.27</b></td>
+                <td><b>$99.62</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4225</b></td>
+                <td><b>99384</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$2.72</b></td>
+                <td><b>$111.68</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4226</b></td>
+                <td><b>99385</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$20.27</b></td>
+                <td><b>$108.59</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4231</b></td>
+                <td><b>99386</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$15.51</b></td>
+                <td><b>$124.97</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4233</b></td>
+                <td><b>99387</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$0.81</b></td>
+                <td><b>$135.86</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4234</b></td>
+                <td><b>99391</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$2.36</b></td>
+                <td><b>$82.17</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4235</b></td>
+                <td><b>99392</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$1.00</b></td>
+                <td><b>$87.41</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4236</b></td>
+                <td><b>99393</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$1.16</b></td>
+                <td><b>$87.41</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4238</b></td>
+                <td><b>99394</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$185.98</b></td>
+                <td><b>$95.36</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4239</b></td>
+                <td><b>99395</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$245.28</b></td>
+                <td><b>$97.98</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4250</b></td>
+                <td><b>99396</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$25.85</b></td>
+                <td><b>$104.06</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4252</b></td>
+                <td><b>99397</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$4.50</b></td>
+                <td><b>$112.25</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4253</b></td>
+                <td><b>99401</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$8.32</b></td>
+                <td><b>$32.14</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4256</b></td>
+                <td><b>99402</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$3.38</b></td>
+                <td><b>$52.17</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4258</b></td>
+                <td><b>99403</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$2.12</b></td>
+                <td><b>$71.25</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4259</b></td>
+                <td><b>99404</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$1.42</b></td>
+                <td><b>$91.55</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4280</b></td>
+                <td><b>99406</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$6.15</b></td>
+                <td><b>$11.90</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4295</b></td>
+                <td><b>99407</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$2.09</b></td>
+                <td><b>$22.66</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4296</b></td>
+                <td><b>99408</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$7.40</b></td>
+                <td><b>$28.28</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4297</b></td>
+                <td><b>99412</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$8.06</b></td>
+                <td><b>$20.70</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4310</b></td>
+                <td><b>99421</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$7.56</b></td>
+                <td><b>$11.86</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4311</b></td>
+                <td><b>99422</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$17.06</b></td>
+                <td><b>$23.18</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4312</b></td>
+                <td><b>99423</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$20.77</b></td>
+                <td><b>$36.83</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4313</b></td>
+                <td><b>99424</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$21.33</b></td>
+                <td><b>$69.15</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4314</b></td>
+                <td><b>99426</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$29.11</b></td>
+                <td><b>$50.60</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4315</b></td>
+                <td><b>99427</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$30.37</b></td>
+                <td><b>$41.46</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4316</b></td>
+                <td><b>99437</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$31.57</b></td>
+                <td><b>$49.50</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4320</b></td>
+                <td><b>99439</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$6.15</b></td>
+                <td><b>$37.68</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4322</b></td>
+                <td><b>99446</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$3.46</b></td>
+                <td><b>$14.60</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4327</b></td>
+                <td><b>99447</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$51.36</b></td>
+                <td><b>$28.04</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4332</b></td>
+                <td><b>99448</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$0.13</b></td>
+                <td><b>$41.75</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4333</b></td>
+                <td><b>99449</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$2.55</b></td>
+                <td><b>$59.24</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4334</b></td>
+                <td><b>99451</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$5.67</b></td>
+                <td><b>$28.26</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4338</b></td>
+                <td><b>99452</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$14.12</b></td>
+                <td><b>$28.82</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4340</b></td>
+                <td><b>99453</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$24.89</b></td>
+                <td><b>$16.28</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4344</b></td>
+                <td><b>99454</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$16.38</b></td>
+                <td><b>$35.82</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4346</b></td>
+                <td><b>99457</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$19.17</b></td>
+                <td><b>$39.34</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4349</b></td>
+                <td><b>99458</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$2.32</b></td>
+                <td><b>$31.51</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
             </tr><tr>
-                <td><b>A4351</b></td>
+                <td><b>99473</b></td>
                 <td class="dim"></td>
                 <td>—</td>
-                <td><b>$2.09</b></td>
+                <td><b>$11.52</b></td>
                 <td class="neg">—</td>
                 <td>—</td>
                 <td><span class="tag tag-new">+ NEW</span></td>
-            </tr><tr><td colspan="7" class="dim">... and 1434 more</td></tr></table></div>
+            </tr><tr><td colspan="7" class="dim">... and 12 more</td></tr></table></div>
 <div class="card"><h2>State-by-State File Summary</h2><table><tr><th>State</th><th>File</th><th>Status</th><th>Size</th><th>Parse Summary</th></tr><tr>
             <td><b>AZ</b></td>
-            <td class="dim">FY_7_PhysicianFeeSchedule.xlsx</td>
-            <td>🔄 UPDATED</td>
-            <td>1,570,210 bytes</td>
-            <td class="dim" style="font-size:10px">AZ | 8,142 rows | code col: ⚠ NOT FOUND | rate col: FFS Program Capped Fee Sched</td>
-        </tr><tr>
-            <td><b>AZ</b></td>
-            <td class="dim">FY_7_PFS_TechnicalProfessionalComponents</td>
-            <td>🔄 UPDATED</td>
-            <td>491,147 bytes</td>
-            <td class="dim" style="font-size:10px">AZ | 998 rows | 998 codes | 0 with rates | avg $0.00 | cols: Procedure Code → 26</td>
-        </tr><tr>
-            <td><b>KY</b></td>
-            <td class="dim">_7DentalFeeSchedule.xlsx</td>
+            <td class="dim">FY_7_PFS_Maternity_New_Codes_Webfile.xls</td>
             <td>🆕 NEW</td>
-            <td>81,862 bytes</td>
-            <td class="dim" style="font-size:10px">KY | 289 rows | 0 codes | 0 with rates | avg $0.00 | cols: Proc Code → Kentucky </td>
+            <td>444,552 bytes</td>
+            <td class="dim" style="font-size:10px">AZ | 28 rows | code col: ⚠ NOT FOUND | rate col: FFS Program Capped Fee Schedule</td>
         </tr><tr>
-            <td><b>MT</b></td>
-            <td class="dim">NewOrderingReferringPrescribingProviderW</td>
-            <td>🆕 NEW</td>
-            <td>89,590 bytes</td>
-            <td class="dim" style="font-size:10px">Unable to parse</td>
-        </tr><tr>
-            <td><b>SC</b></td>
-            <td class="dim">Fee Schedule.xlsx</td>
+            <td><b>OR</b></td>
+            <td class="dim">Comparative-Payment-Rate-Analysis-Report</td>
             <td>🔄 UPDATED</td>
-            <td>200,140 bytes</td>
-            <td class="dim" style="font-size:10px">SC | 2,915 rows | 2,896 codes | 2,674 with rates | avg $413.85 | cols: Proc Code</td>
+            <td>42,933 bytes</td>
+            <td class="dim" style="font-size:10px">OR | 227 rows | 62 codes | 62 with rates | avg $74.44 | cols: Evaluation and Man</td>
+        </tr><tr>
+            <td><b>OR</b></td>
+            <td class="dim">HCBS-Rate-Disclosure.xlsx</td>
+            <td>🔄 UPDATED</td>
+            <td>33,430 bytes</td>
+            <td class="dim" style="font-size:10px">OR | 62 rows | code col: ⚠ NOT FOUND | rate col: Average Hourly Payment Rate Non</td>
         </tr></table></div>
 
     <div class="footer">
