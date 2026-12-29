@@ -1376,7 +1376,7 @@
   "https://img1.scdhhs.gov/fees/FEE_MIDWIF.xlsx": "4cafa68681d1f046111180672b46232de5f53ffc4557977b8f92084cc9f28ece",
   "https://img1.scdhhs.gov/fees/FEE_NNAAP.xlsx": "8d9f52b60ed52f0b86ebfa99eb40a43b87472768a3323586091c575361fcfa98",
   "https://img1.scdhhs.gov/fees/FEE_OMPANP.xlsx": "a916092f4a65318cab9f2600d09f607c807504ae40d554f0d91251d149074a37",
-  "https://img1.scdhhs.gov/fees/FEE_PODIA.xlsx": "2eb7af3ab370788f8965906e1fdb37e1a39d556670001db55a40b56cd2fc93ca",
+  "https://img1.scdhhs.gov/fees/FEE_PODIA.xlsx": "91850a56999380a9568cc06479bd99ed56eba8b9613c4df32921d75ac061137d",
   "https://img1.scdhhs.gov/fees/fee_OPTIC.xlsx": "6294a8cba224a714ca0a6f719d8898ae500a64c319ccd440e377a259b73498e3",
   "https://www.chfs.ky.gov/agencies/dms/DMSFeeRateSchedules/CAHOctober2026.xlsx": "3b74fac1808a64943574bf92636e15f1cb302c783ce5136557bece9065f16598",
   "https://hcpf.colorado.gov/sites/hcpf/files/CHP%2BImmunization_Fee%20Schedule_07.2026_V1.3.xlsx": "188dfaa72720131ce581e041d1aeb6da3388d5a4df0f18e79cd8f76550d67c3a",
@@ -1396,7 +1396,7 @@
   "https://www.chfs.ky.gov/agencies/dms/DMSFeeRateSchedules/2027PhysicianFeeSchedule.xlsx": "292cbe0bdbb5a136afcc57d34ad2e3a13491008af8aa576d986d0a2c81423367",
   "https://www.chfs.ky.gov/agencies/dms/DMSFeeRateSchedules/2027TransportationRates.xlsx": "09b663e552208bf4072402434eb314e87f7ca22d16d2c4957e8bccd62e58c074",
   "https://www.chfs.ky.gov/agencies/dms/DMSFeeRateSchedules/CAHNovember2026.xlsx": "5d98194ae33ad7afae423c8d349d1d9899c9ebb900815dbcf7ed5675cdfd9d49",
-  "https://www.hca.wa.gov/assets/billers-and-providers/fqhc-rhc-enhancement-rates-20270101.xlsx": "37ae2754fb3eb85d69ac5718f4bdf8fdc740185e2af8a201daa8b3f54b35fcf9",
+  "https://www.hca.wa.gov/assets/billers-and-providers/fqhc-rhc-enhancement-rates-20270101.xlsx": "b0cc9d98b6a91d71e2ab267411c1161bc6b6c12165b79ef00c3011d7fe9a0466",
   "https://www.chfs.ky.gov/agencies/dms/DMSFeeRateSchedules/2027DentalFeeSchedule.xlsx": "e0e9ce001be36691cb96f95906e000036b73c368581789ffd133b8ea698d3f19",
   "https://medicaidprovider.mt.gov/docs/providernotices/2026/NewOrderingReferringPrescribingProviderWebpageandMonthlyEnrolledProviderListProviderNotice.pdf": "00f661d916951acda6ac63c97bdbecf2a600facc3b50ceff206040d6ff113378",
   "https://www.azahcccs.gov/PlansProviders/Downloads/FFSrates/Physician/2026/FY27_PFS_Maternity_New_Codes_Webfile.xlsx": "6ec3ab649cbe9f01bf44b2cb44308ad396904fa046be006443aa71e38cb89df4",
@@ -1407,5 +1407,6 @@
   "https://www.hca.wa.gov/assets/billers-and-providers/neurodevelopmental-centers-20270101.xlsx": "14247a7705075c5fd171e8835c3b0daeabb3d51d56dd00d51d996bd726b02766",
   "https://www.hca.wa.gov/assets/billers-and-providers/outpatient-rehabilitation-20270101.xlsx": "b511cfc67885ef384a4024bbddde7ea6307bfc35a75c227cca2e310ca22b59c4",
   "https://www.hca.wa.gov/assets/billers-and-providers/rhc-encounter-rates-20270101.xlsx": "a8829c6cb4246032fed506b56232112721b2e7246fc1c13e5ebadf4f03202b58",
-  "https://www.hca.wa.gov/assets/billers-and-providers/school-based-20270101.xlsx": "599485b41a911ae18a608436553c1dee355c0f425ace7c87ce1ec7afe32c1167"
+  "https://www.hca.wa.gov/assets/billers-and-providers/school-based-20270101.xlsx": "599485b41a911ae18a608436553c1dee355c0f425ace7c87ce1ec7afe32c1167",
+  "https://hcpf.colorado.gov/sites/g/files/lrnvjt4251/files/PAD%20Fee%20Schedule%20-%20CY%202027_Q1%20v1.0.xlsx": "c83a4c96b680c27766a35dbe97e5d72e3a80fe1b2fc2717880f2be0b5eb9381a"
 }
